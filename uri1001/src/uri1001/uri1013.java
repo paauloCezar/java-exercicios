@@ -17,6 +17,8 @@ public class uri1013 {
 		int maiorC = (c + maiorAB + Math.abs(c - maiorAB)) / 2;
 		
 		System.out.println(maiorC + " eh o maior");
+		
+		sc.close();
 	}
 
 }
