@@ -1,10 +1,24 @@
 package uri1001;
 
+import java.util.Locale;
+import java.util.Scanner;
+
 public class uri1019 {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+		
+		Locale.setDefault(Locale.US);
+		Scanner sc = new Scanner(System.in);
 
+		int N = sc.nextInt();
+		int horas = N / 3600;
+		int resto = N % 3600;
+		int minutos = resto / 60 ;
+		int segundos = resto % 60;
+		
+		System.out.println(horas + ":" + minutos + ":" + segundos);
+		
+		sc.close();
 	}
 
 }
