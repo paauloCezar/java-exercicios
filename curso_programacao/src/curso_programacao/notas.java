@@ -14,10 +14,9 @@ public class notas {
 		double nota2 = sc.nextDouble();
 		double somaNotas = nota1 + nota2;
 		
-		if (somaNotas > 60) {
-			System.out.printf("NOTA FINAL = %.1f", somaNotas);
-		} else {
-			System.out.println("NOTA FINAL = " + somaNotas);
+		System.out.printf("NOTA FINAL = %.1f%n", somaNotas);
+		
+		if (somaNotas < 60.0) {
 			System.out.printf("REPROVADO");
 		}
 		
